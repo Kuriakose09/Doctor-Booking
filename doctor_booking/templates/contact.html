@@ -1,0 +1,21 @@
+{%extends 'base.html'%}
+{%block link%}{% load static %}<link href="{% static '/css/contact_style.css'%}" rel="stylesheet">{%endblock%}
+{%block title%}
+  Contact
+{%endblock%}
+{%block content%}
+   <div class="container">
+        <h1>Contact Us</h1>
+
+        <p>
+            We are always happy to hear from you!  
+            If you have any questions, suggestions, or just want to reach out, feel free to contact us through the details below.
+        </p>
+
+        <div class="contact-info">
+            <p>Phone: +91 9876543210</p>
+            <p>Email: contact@example.com</p>
+            <p>Address: 123, Example Street, City, Country</p>
+        </div>
+    </div>
+{%endblock%}

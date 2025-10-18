@@ -1,0 +1,20 @@
+{%extends 'base.html'%}
+{%block title%}
+  Booking
+{%endblock%}
+{%block content%}
+  <form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <!-- {% csrf_token %}
+    <input type="text" name="name" placeholder="Enter name"><br><br>
+    <input type="text" name="lastname" placeholder="Enter lastname"><br><br>
+    <input type="tel" name="phone" placeholder="Enter Phone Number"><br><br>
+    <input type="email" name="email" placeholder="Email"><br><br>
+    <section>
+      <option></option>
+    </section>
+    <button type="submit">Upload</button> -->
+    {{form.as_p}}
+    <button type="submit">Submit</button>
+</form>
+{%endblock%}

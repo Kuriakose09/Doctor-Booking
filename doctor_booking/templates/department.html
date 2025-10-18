@@ -1,0 +1,21 @@
+
+{%extends 'base.html'%}
+{%block link%}{% load static %}<link href="{% static '/css/dept_style.css'%}" rel="stylesheet">{%endblock%}
+{%block title%}
+  Department
+{%endblock%}
+{%block content%}
+<div class="dep_body container text-center">
+  <h1> Departments </h1>
+  {%for d in dept%}
+<div class="card">
+  <div class="card-body">
+    <h2 class="card-title">{{d.dep_name}}</h2>
+    <p class="card-text">{{d.dep_description }}</p>
+  </div>
+</div>
+  {% endfor %}
+</div>
+{%endblock%}
+  = models.CharField(max_length=50)
+    dep_description 

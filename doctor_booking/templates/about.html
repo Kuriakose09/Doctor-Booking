@@ -1,0 +1,65 @@
+{%extends 'base.html'%}
+{%block link%}{% load static %}<link href="{% static '/css/about_style.css'%}" rel="stylesheet">{%endblock%}
+{%block title%}
+  About
+{%endblock%}
+{%block content%}
+ <div class="wrapper">
+        <!-- Header -->
+        <div class="page-title">
+            <h1>About</h1>
+            <p>A simple platform to help patients find doctors and book appointments easily.</p>
+        </div>
+
+        <!-- Our Mission -->
+        <div class="content-block" id="mission-block">
+            <h2>Our Mission</h2>
+            <p>To make healthcare accessible and convenient for all by connecting patients with doctors efficiently.</p>
+        </div>
+
+        <!-- Doctors Section -->
+        <!-- <div class="content-block" id="doctors-block">
+            <h2>Our Doctors</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>Doctor A</h3>
+                    <p>Specialty / Description</p>
+                </div>
+                <div class="info-card">
+                    <h3>Doctor B</h3>
+                    <p>Specialty / Description</p>
+                </div>
+                <div class="info-card">
+                    <h3>Doctor C</h3>
+                    <p>Specialty / Description</p>
+                </div>
+            </div>
+        </div> -->
+
+        <!-- Services Section -->
+        <!-- <div class="content-block" id="services-block">
+            <h2>Our Services</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>Service A</h3>
+                    <p>Brief description of the service.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Service B</h3>
+                    <p>Brief description of the service.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Service C</h3>
+                    <p>Brief description of the service.</p>
+                </div>
+            </div>
+        </div> -->
+
+        <!-- About Story -->
+        <div class="content-block" id="story-block">
+            <h2>Our Story</h2>
+            <p>Doctor Booking was created to simplify finding doctors and booking appointments. Our platform is straightforward, efficient, and focused on providing a smooth experience for patients.</p>
+        </div>
+
+    </div>
+{%endblock%}

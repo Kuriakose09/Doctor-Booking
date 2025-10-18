@@ -1,0 +1,21 @@
+{%extends 'base.html'%}
+{%block link%}{% load static %}<link href="{% static '/css/doc_style.css'%}" rel="stylesheet">{%endblock%}
+{%block title%}
+  Doctors
+{%endblock%}
+{%block content%}
+<div class="dep_body container text-center">
+  <h1>Doctors </h1>
+  {%for d in doct%}
+<div class="card doc_card">
+  <img src="{{d.doc_img.url}}" class="doc_card_img card-img-top" alt="...">
+  <div class="card-body">
+    <h2 class="card-title">{{d.doc_name}}</h2>
+    <p class="card-text">{{d.doc_spec }}</p>
+    <p class="card-text">{{d.dep_name }}</p>
+    
+  </div>
+</div>
+  {% endfor %}
+</div>
+{%endblock%}

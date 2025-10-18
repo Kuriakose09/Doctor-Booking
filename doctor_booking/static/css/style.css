@@ -1,0 +1,48 @@
+/* .nav-link:hover{
+    color: black;
+    background-color: burlywood;
+}
+.nav-link:active{
+    color: gray;
+    border: 1px solid black;
+} */
+/* .navbar .nav-link.active {
+    color: gray;
+    font-weight: bold; 
+} */
+body{
+    background-color: rgb(142, 226, 201);
+}
+.navbar-brand{  
+            color: white; 
+            font-size:40px;
+            font-weight:700;
+}  
+.nav-link{
+        color: white;
+        font-size: 20px;
+}
+.nav-link.active {
+  color: rgb(205, 239, 128);  /* or gray */
+  font-weight: bolder;
+}
+
+.nav-link:hover {
+  color: black;
+  font-weight: bold;
+}
+.d-block{
+    height: auto;
+    width: 100%;
+}
+.navbar-bottom{
+    color: white;
+    font-size: 35px;
+    font-weight: 500;
+}
+.fixed-bottom{
+    height: 70px;
+}
+.fixed-top{
+    height: 80px;
+}

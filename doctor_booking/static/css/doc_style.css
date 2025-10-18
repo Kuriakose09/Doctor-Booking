@@ -1,0 +1,23 @@
+.dep_body{
+    align-items: center;
+    margin-bottom: 80px;
+}
+.doc_card{
+    background-color: black;
+    color: aliceblue;
+    margin-bottom: 10px;
+    width: 900px;
+    margin-left: 200px;
+}
+h1{
+    margin-bottom: 30px;
+    font-size: 100px;
+    font-weight: 800;
+}
+.doc_card_img{
+    display: block;       /* Makes the image behave like a block */
+    margin: 0 auto 15px;  /* Centers the image horizontally and adds bottom space */
+    border-radius: 10px;  /* Optional: rounded corners */
+    max-width: 150px;     /* Controls image size */
+    height: auto;
+}
